@@ -1,7 +1,6 @@
-# Hi, I’m Raman Kumar 👋
+# Hi, I’m Raman 👋
 
-**Senior AI Engineer · LLM Applications & Agentic Systems · Go, Python, Distributed Systems**
-📍 Bengaluru, India
+**Software Engineer | 10+ Years Building & Scaling Systems | AI/GenAI Platform Architect
 
 I’ve spent ~10 years building low-latency, high-throughput backends. Now I bring that production discipline to LLM applications: agents that call tools, retrieve with citations, remember context, keep humans in the loop, and are measured with evals and tracing.
 
