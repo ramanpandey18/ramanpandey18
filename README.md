@@ -1,6 +1,6 @@
 # Hi, I’m Raman 👋
 
-**Software Engineer | 10+ Years Building & Scaling Systems | AI/GenAI Platform Architect
+**Software Engineer** | 10+ Years Building & Scaling Systems | AI/GenAI Platform Architect
 
 I’ve spent ~10 years building low-latency, high-throughput backends. Now I bring that production discipline to LLM applications: agents that call tools, retrieve with citations, remember context, keep humans in the loop, and are measured with evals and tracing.
 
