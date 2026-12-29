@@ -46,4 +46,4 @@ I’ve spent ~10 years building low-latency, high-throughput backends. Now I bri
 
 ## 📫 Let’s Connect
 
-[LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE) · [Email](mailto:ramanpandey1807@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/raman-kumar-62b876139/) · [Email](mailto:ramanpandey1807@gmail.com)
